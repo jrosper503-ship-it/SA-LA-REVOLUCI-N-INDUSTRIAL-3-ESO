@@ -1,0 +1,864 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202603312228097M53FN</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260331222809ON0N1C</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Transformando el mundo: de la Revolución Industrial a la era digital</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Situación de aprendizaje sobre la I revolución Industrial</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Juan Rosas Pérez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>En esta situación de aprendizaje el alumnado de 3º de ESO comparará características de las diferentes revoluciones industriales utilizando recursos TIC. Como producto final tendrán que exponer a sus compañeros un eje cronológico realizado con Tiki-toki en el que se comparen las diversas características y elementos de las diversas revoluciones tecnológicas.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1774988030627</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnf1y509-5cvivx5lo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnf1y509-5cvivx5lo</odePageId>
+      <odeBlockId>block-1774887285928-4pjrof4aa</odeBlockId>
+      <blockName>¿QUÉ VAMOS A HACER?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnf1y509-5cvivx5lo</odePageId>
+          <odeBlockId>block-1774887285928-4pjrof4aa</odeBlockId>
+          <odeIdeviceId>idevice-1774887285927-2ayyq9zvs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Buenas a todos! Vamos a realizar nuestro proyecto sobre la Revolución Industrial, en el siguiente enlace tenéis la información completa sobre las distintas características que deberá tener y cómo vamos a realizarlo.</p>
+<p><a href="https://docs.google.com/document/d/1N5_8taT1XHVokmcEEqt8zsd8Qz39z7QE-CI3x_VZmog/edit?usp=sharing" title="">https://docs.google.com/document/d/1N5_8taT1XHVokmcEEqt8zsd8Qz39z7QE-CI3x_VZmog/edit?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774887285927-2ayyq9zvs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Buenas a todos! Vamos a realizar nuestro proyecto sobre la Revolución Industrial, en el siguiente enlace tenéis la información completa sobre las distintas características que deberá tener y cómo vamos a realizarlo.</p>\n<p><a href=\"https://docs.google.com/document/d/1N5_8taT1XHVokmcEEqt8zsd8Qz39z7QE-CI3x_VZmog/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1N5_8taT1XHVokmcEEqt8zsd8Qz39z7QE-CI3x_VZmog/edit?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnf1y50d-bi8y9qd79</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>LICENCIAS Y SEGURIDAD</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LICENCIAS Y SEGURIDAD</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LICENCIAS Y SEGURIDAD</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnf1y50d-bi8y9qd79</odePageId>
+      <odeBlockId>block-1774888097559-sq5tjv6mi</odeBlockId>
+      <blockName>¿QUÉ HAY QUE TENER EN CUENTA ANTES DE EMPEZAR?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnf1y50d-bi8y9qd79</odePageId>
+          <odeBlockId>block-1774888097559-sq5tjv6mi</odeBlockId>
+          <odeIdeviceId>idevice-1774888097557-rp4gm9oqi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Antes de comenzar el proyecto, todos debemos tener en cuenta una serie de aspectos relativos a la protección de los datos personales y las garantías de derechos digitales. Es por esto por lo que aquí os dejo una infografía para que de manera visual tengamos claros los siguientes aspectos.</p>
+<p><a href="{{context_path}}/content/resources/Infografía Licencias y Seguridad.pdf" title="Infografía Licencias y Seguridad.pdf">{{context_path}}/content/resources/Infografía Licencias y Seguridad.pdf</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774888097557-rp4gm9oqi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Antes de comenzar el proyecto, todos debemos tener en cuenta una serie de aspectos relativos a la protección de los datos personales y las garantías de derechos digitales. Es por esto por lo que aquí os dejo una infografía para que de manera visual tengamos claros los siguientes aspectos.</p>\n<p><a href=\"{{context_path}}/content/resources/Infografía Licencias y Seguridad.pdf\" title=\"Infografía Licencias y Seguridad.pdf\">{{context_path}}/content/resources/Infografía Licencias y Seguridad.pdf</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnf1y50e-4twpt8w5g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>DESCRIPCIÓN DEL PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCRIPCIÓN DEL PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCRIPCIÓN DEL PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnf1y50e-4twpt8w5g</odePageId>
+      <odeBlockId>block-1774888372652-csfurrps9</odeBlockId>
+      <blockName>¿QUÉ VAMOS A HACER?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnf1y50e-4twpt8w5g</odePageId>
+          <odeBlockId>block-1774888372652-csfurrps9</odeBlockId>
+          <odeIdeviceId>idevice-1774888372650-1l5tyrey7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En nuestro proyecto final vamos a utilizar Tiki-Toki en Geografía e Historia 3º de ESO para trabajar la Revolución Industrial y su comparación con los cambios tecnológicos actuales. Este permite al alumnado comprender de forma visual y ordenada los procesos históricos a través de líneas del tiempo interactivas, facilitando la relación entre causas y consecuencias y la diferenciación de etapas. Además, su posibilidad de crear cronologías paralelas favorece el análisis comparativo entre el pasado y el presente, ayudando a identificar similitudes y diferencias en aspectos como el impacto social, económico o laboral de la tecnología. A esto se suma la integración de recursos multimedia (imágenes, vídeos, textos), que enriquece el aprendizaje y aumenta la motivación, así como el fomento de metodologías activas, ya que el alumnado investiga, selecciona información y construye su propio conocimiento. Por último, contribuye al desarrollo de la competencia digital y al trabajo cooperativo, convirtiéndose en una herramienta muy completa para abordar contenidos históricos de manera significativa y conectada con la realidad actual.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774888372650-1l5tyrey7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En nuestro proyecto final vamos a utilizar Tiki-Toki en Geografía e Historia 3º de ESO para trabajar la Revolución Industrial y su comparación con los cambios tecnológicos actuales. Este permite al alumnado comprender de forma visual y ordenada los procesos históricos a través de líneas del tiempo interactivas, facilitando la relación entre causas y consecuencias y la diferenciación de etapas. Además, su posibilidad de crear cronologías paralelas favorece el análisis comparativo entre el pasado y el presente, ayudando a identificar similitudes y diferencias en aspectos como el impacto social, económico o laboral de la tecnología. A esto se suma la integración de recursos multimedia (imágenes, vídeos, textos), que enriquece el aprendizaje y aumenta la motivación, así como el fomento de metodologías activas, ya que el alumnado investiga, selecciona información y construye su propio conocimiento. Por último, contribuye al desarrollo de la competencia digital y al trabajo cooperativo, convirtiéndose en una herramienta muy completa para abordar contenidos históricos de manera significativa y conectada con la realidad actual.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnf1y50f-614s254t8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>HERRAMIENTAS DE CURACIÓN</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTAS DE CURACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTAS DE CURACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnf1y50f-614s254t8</odePageId>
+      <odeBlockId>block-1774888522718-tbadaqgfs</odeBlockId>
+      <blockName>¿DE DÓNDE SACAMOS LA INFORMACIÓN?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnf1y50f-614s254t8</odePageId>
+          <odeBlockId>block-1774888522718-tbadaqgfs</odeBlockId>
+          <odeIdeviceId>idevice-1774888522716-lranrc6ja</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para la realización de nuestro trabajo vamos a utilizar una serie de recursos, los cuales hemos seleccionado cuidadosamente, tanto para el alumnado como para el docente. A continuación dejamos los links de cada uno parea que podáis acceder a ellos:</p>
+<p>Recursos para el docente: <a href="https://www.symbaloo.com/mix/la-revolucion-industrial-kuck" title="">https://www.symbaloo.com/mix/la-revolucion-industrial-kuck</a></p>
+<p>Recursos para el alumnado: <a href="https://padlet.com/jrosper503/la-revoluci-n-industrial-nhz6ap232dgt7s0f" title="">https://padlet.com/jrosper503/la-revoluci-n-industrial-nhz6ap232dgt7s0f</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774888522716-lranrc6ja","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para la realización de nuestro trabajo vamos a utilizar una serie de recursos, los cuales hemos seleccionado cuidadosamente, tanto para el alumnado como para el docente. A continuación dejamos los links de cada uno parea que podáis acceder a ellos:</p>\n<p>Recursos para el docente: <a href=\"https://www.symbaloo.com/mix/la-revolucion-industrial-kuck\" title=\"\">https://www.symbaloo.com/mix/la-revolucion-industrial-kuck</a></p>\n<p>Recursos para el alumnado: <a href=\"https://padlet.com/jrosper503/la-revoluci-n-industrial-nhz6ap232dgt7s0f\" title=\"\">https://padlet.com/jrosper503/la-revoluci-n-industrial-nhz6ap232dgt7s0f</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnf1y50g-r24qveke4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ACTIVIDADES Y TAREAS</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDADES Y TAREAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDADES Y TAREAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnf1y50g-r24qveke4</odePageId>
+      <odeBlockId>block-1774888911710-68867xq71</odeBlockId>
+      <blockName>¿CÓMO LO VAMOS A HACER?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnf1y50g-r24qveke4</odePageId>
+          <odeBlockId>block-1774888911710-68867xq71</odeBlockId>
+          <odeIdeviceId>idevice-1774888911708-ye9ap8odo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Nuestra situación de aprendizaje va a tener una extensión de ocho sesiones, para que tengáis claro que es lo que vamos a hacer en cada sesión, os adjunto una línea del tiempo con las distintas actividades y tareas que vamos a llevar a cabo.</p>
+<p><a href="{{context_path}}/content/resources/REVOLUCIÓN INDUSTRIAL 3º ESO (JUAN ROSAS).pdf" title="REVOLUCIÓN INDUSTRIAL 3º ESO (JUAN ROSAS).pdf">{{context_path}}/content/resources/REVOLUCIÓN INDUSTRIAL 3º ESO (JUAN ROSAS).pdf</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774888911708-ye9ap8odo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Nuestra situación de aprendizaje va a tener una extensión de ocho sesiones, para que tengáis claro que es lo que vamos a hacer en cada sesión, os adjunto una línea del tiempo con las distintas actividades y tareas que vamos a llevar a cabo.</p>\n<p><a href=\"{{context_path}}/content/resources/REVOLUCIÓN INDUSTRIAL 3º ESO (JUAN ROSAS).pdf\" title=\"REVOLUCIÓN INDUSTRIAL 3º ESO (JUAN ROSAS).pdf\">{{context_path}}/content/resources/REVOLUCIÓN INDUSTRIAL 3º ESO (JUAN ROSAS).pdf</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnf1y50h-si5xmm1yd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRITERIOS DE EVALUACIÓN</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRITERIOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRITERIOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnf1y50h-si5xmm1yd</odePageId>
+      <odeBlockId>block-1774889352062-rag9ma9ag</odeBlockId>
+      <blockName>¿CÓMO LO VAMOS A EVALUAR?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnf1y50h-si5xmm1yd</odePageId>
+          <odeBlockId>block-1774889352062-rag9ma9ag</odeBlockId>
+          <odeIdeviceId>idevice-1774889352060-o04t7j2gi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En los siguientes documentos os detallo qué criterios de evaluación vamos a evaluar y qué instrumentos vamos a utilizar para ello.</p>
+<p><a href="https://docs.google.com/document/d/1LGFnN49NL-h3NvdPvBJJmIA3iASwd8Sh4DnGo1sHAnU/edit?usp=sharing" title="">https://docs.google.com/document/d/1LGFnN49NL-h3NvdPvBJJmIA3iASwd8Sh4DnGo1sHAnU/edit?usp=sharing</a></p>
+<p><a href="https://docs.google.com/document/d/1mtF3T6QnDSnjnyPiEwSqbK_WHHKomviWFgMgFs0Mr-0/edit?usp=sharing" title="">https://docs.google.com/document/d/1mtF3T6QnDSnjnyPiEwSqbK_WHHKomviWFgMgFs0Mr-0/edit?usp=sharing</a></p>
+<p><a href="https://docs.google.com/document/d/1gvkHxxlX5jwoORYCzWgA_faHZS35kGj-XAjaAp4cYIs/edit?usp=sharing" title="">https://docs.google.com/document/d/1gvkHxxlX5jwoORYCzWgA_faHZS35kGj-XAjaAp4cYIs/edit?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774889352060-o04t7j2gi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En los siguientes documentos os detallo qué criterios de evaluación vamos a evaluar y qué instrumentos vamos a utilizar para ello.</p>\n<p><a href=\"https://docs.google.com/document/d/1LGFnN49NL-h3NvdPvBJJmIA3iASwd8Sh4DnGo1sHAnU/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1LGFnN49NL-h3NvdPvBJJmIA3iASwd8Sh4DnGo1sHAnU/edit?usp=sharing</a></p>\n<p><a href=\"https://docs.google.com/document/d/1mtF3T6QnDSnjnyPiEwSqbK_WHHKomviWFgMgFs0Mr-0/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1mtF3T6QnDSnjnyPiEwSqbK_WHHKomviWFgMgFs0Mr-0/edit?usp=sharing</a></p>\n<p><a href=\"https://docs.google.com/document/d/1gvkHxxlX5jwoORYCzWgA_faHZS35kGj-XAjaAp4cYIs/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1gvkHxxlX5jwoORYCzWgA_faHZS35kGj-XAjaAp4cYIs/edit?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnf1y50h-ddoxkfhlo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnf1y50h-ddoxkfhlo</odePageId>
+      <odeBlockId>block-1774889666207-ijtbc971e</odeBlockId>
+      <blockName>¿CÓMO VAMOS A PROCEDER?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnf1y50h-ddoxkfhlo</odePageId>
+          <odeBlockId>block-1774889666207-ijtbc971e</odeBlockId>
+          <odeIdeviceId>idevice-1774889666205-71o5er1ie</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta guía didáctica queremos esbozar las actividades a realizar en la situación de aprendizaje con sus distintos criterios, lo cual se puede observar en el siguiente enlace:</p>
+<p><a href="https://docs.google.com/document/d/1LGFnN49NL-h3NvdPvBJJmIA3iASwd8Sh4DnGo1sHAnU/edit?usp=sharing" title="">https://docs.google.com/document/d/1LGFnN49NL-h3NvdPvBJJmIA3iASwd8Sh4DnGo1sHAnU/edit?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774889666205-71o5er1ie","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta guía didáctica queremos esbozar las actividades a realizar en la situación de aprendizaje con sus distintos criterios, lo cual se puede observar en el siguiente enlace:</p>\n<p><a href=\"https://docs.google.com/document/d/1LGFnN49NL-h3NvdPvBJJmIA3iASwd8Sh4DnGo1sHAnU/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1LGFnN49NL-h3NvdPvBJJmIA3iASwd8Sh4DnGo1sHAnU/edit?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnf1y50i-o20iwpnam</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnf1y50i-o20iwpnam</odePageId>
+      <odeBlockId>block-1774988365573-yxm8tgovk</odeBlockId>
+      <blockName>INFORMACIÓN DEL AUTOR</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnf1y50i-o20iwpnam</odePageId>
+          <odeBlockId>block-1774988365573-yxm8tgovk</odeBlockId>
+          <odeIdeviceId>idevice-1774988365570-nhcmjt673</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Transformando el mundo: de la Revolución Industrial a la era digital</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">En esta situación de aprendizaje el alumnado de 3º de ESO comparará características de las diferentes revoluciones industriales utilizando recursos TIC. Como producto final tendrán que exponer a sus compañeros un eje cronológico realizado con Tiki-toki en el que se comparen las diversas características y elementos de las diversas revoluciones tecnológicas.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Juan Rosas Pérez</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
